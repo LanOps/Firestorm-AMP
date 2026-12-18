@@ -1,0 +1,12 @@
+{
+    "id": "fcec5a65-54cd-43c4-8bf8-402a209c1724",
+    "authors": [
+        "LanOps"
+    ],
+    "origin": "https://github.com/LanOps/Firestorm-AMP.git",
+    "url": "https://github.com/LanOps/Firestorm-AMP",
+    "imagefile": "",
+    "prefix": "",
+    "default_branch": "main",
+    "repotype": "AppTemplates"
+}
