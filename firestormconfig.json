@@ -119,8 +119,8 @@
         "InputType": "number",
         "MinValue": "1",
         "ParamFieldName": "Engine.GameInfo.MaxPlayers",
-        "DefaultValue": "64",
-        "Placeholder": "64",
+        "DefaultValue": "32",
+        "Placeholder": "32",
         "Suffix": "players",
         "EnumValues": {}
     },
