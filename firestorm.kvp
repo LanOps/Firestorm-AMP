@@ -36,7 +36,7 @@ App.ExecutableLinux=/usr/bin/xvfb-run
 App.WorkingDir=server/Binaries/Win64
 App.LinuxCommandLineArgs=-a wine "./UDK.exe"
 App.WindowsCommandLineArgs=
-App.CommandLineArgs={{$PlatformArgs}} server {{Map}}?maxplayers={{$MaxUsers}}{{$FormattedArgs}} -Port={{$ServerPort}} -MultiHome={{$ApplicationIPBinding}} -log -forcelogflush
+App.CommandLineArgs={{$PlatformArgs}} server {{Map}}?maxplayers={{$MaxUsers}}{{$FormattedArgs}} -Port={{$ServerPort}} -MultiHome={{$ApplicationIPBinding}} -seekfreeloadingserver -log -forcelogflush
 App.UseLinuxIOREDIR=False
 App.AppSettings={}
 App.EnvironmentVariables={"WINEPREFIX":"{{$FullRootDir}}.wine","WINEARCH":"win64","WINEDEBUG":"-all"}
