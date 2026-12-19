@@ -83,7 +83,7 @@ App.SteamUpdateAnonymousLogin=True
 App.SteamForceLoginPrompt=False
 App.RapidStartup=True
 App.DumpFullChildProcessTree=False
-App.MonitorChildProcessName=^.*UDK\.exe.*-Port={{$ServerPort}}.*$
+App.MonitorChildProcessName=^[^ ]*UDK\.exe .*-Port={{$ServerPort}}.*$
 App.SupportsUniversalSleep=False
 App.WakeupMode=Any
 App.ApplicationReadyMode=RegexMatch
